@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   docs:
-    uses: DCC-BS/ci-workflows/.github/workflows/llm-doc-update-conditional.yml@4594d0b9ddf95dcd54c25e599f927d5a23ae7950 # v10.0.6
+    uses: DCC-BS/ci-workflows/.github/workflows/llm-doc-update-conditional.yml@1e0e720b0f5ffbd5101f0bfa8e1d0e2996117a45 # v10.0.7
     permissions:
       contents: read
       issues: write
