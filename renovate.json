@@ -12,7 +12,7 @@
   "lockFileMaintenance": {
     "enabled": true
   },
-  "minimumReleaseAge": "14 days",
+  "minimumReleaseAge": "7 days",
   "packageRules": [
     {
       "automerge": true,
