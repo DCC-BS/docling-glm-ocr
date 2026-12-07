@@ -16,7 +16,7 @@ jobs:
   # Quality checks via the DCC-BS CI pipeline (mise run ci-check)
   # ---------------------------------------------------------------------------
   quality:
-    uses: DCC-BS/ci-workflows/.github/workflows/ci.yml@1e0e720b0f5ffbd5101f0bfa8e1d0e2996117a45 # v10.0.7
+    uses: DCC-BS/ci-workflows/.github/workflows/ci.yml@734498168d18be2b0c99667aa243faabe6b7f0a5 # v10.0.8
     permissions:
       contents: read
       pull-requests: write
@@ -42,7 +42,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Setup mise
-        uses: DCC-BS/ci-workflows/actions/setup-mise@1e0e720b0f5ffbd5101f0bfa8e1d0e2996117a45 # v10.0.7
+        uses: DCC-BS/ci-workflows/actions/setup-mise@734498168d18be2b0c99667aa243faabe6b7f0a5 # v10.0.8
 
       - name: Run tests with coverage
         run: mise run test:unit
